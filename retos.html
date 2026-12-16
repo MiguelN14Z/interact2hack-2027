@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Retos · Interact2Hack 2027</title>
+  <meta name="description" content="Los 5 retos de Interact2Hack 2027: categoría, empresa que lo plantea, de qué trata, cómo se evalúa y qué puedes ganar.">
+  <meta name="theme-color" content="#050307">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/favicon.png">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_EC">
+  <meta property="og:site_name" content="Interact2Hack 2027">
+  <meta property="og:title" content="Retos · Interact2Hack 2027">
+  <meta property="og:description" content="Los 5 retos de Interact2Hack 2027: categoría, empresa que lo plantea, de qué trata, cómo se evalúa y qué puedes ganar.">
+  <meta property="og:url" content="https://migueln14z.github.io/interact2hack-2027/retos.html">
+  <meta property="og:image" content="https://migueln14z.github.io/interact2hack-2027/img/escenario-2026.jpg">
+  <meta property="og:image:alt" content="Participantes de Interact2Hack 2026 en el escenario del evento">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="css/estilos.css?v=20261215d">
+  <script>(function(d){if(window.matchMedia&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){d.classList.add('js-anim');setTimeout(function(){if(!window.i2hAnim)d.classList.remove('js-anim')},3000)}})(document.documentElement)</script>
+  <script src="js/main.js?v=20261215d" defer></script>
+  <script src="js/mision.js?v=20261215d" defer></script>
+  <!-- Contenido provisional: data-provisional -->
+</head>
+<body class="font-sans text-white">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <canvas id="cosmos" aria-hidden="true"></canvas>
+
+  <!-- MENÚ -->
+  <header class="sticky top-0 z-40 border-b border-linea-suave bg-negro/90 backdrop-blur">
+    <section class="contenedor flex items-center justify-between gap-4 py-[10px] md:py-[14px]">
+      <a href="index.html" class="inline-flex min-h-[44px] shrink-0 items-center">
+        <img src="img/logo-i2h.png" alt="Interact2Hack, ir a Inicio" width="560" height="264" class="h-10 w-auto md:h-12">
+      </a>
+      <nav aria-label="Principal" class="hidden lg:block">
+        <ul class="flex items-center gap-6 xl:gap-9">
+          <li><a class="nav-enlace" href="index.html">Inicio</a></li>
+          <li><a class="nav-enlace" href="retos.html" aria-current="page">Retos</a></li>
+          <li><a class="nav-enlace" href="cronograma.html">Cronograma</a></li>
+          <li><a class="nav-enlace" href="aliados.html">Aliados</a></li>
+          <li><a class="nav-enlace" href="inscripcion.html">Inscripción</a></li>
+        </ul>
+      </nav>
+      <section class="flex items-center gap-2">
+        <a class="btn btn-sm btn-primario" href="inscripcion.html#inscribete">Inscríbete</a>
+        <button type="button" class="inline-flex h-11 w-11 items-center justify-center lg:hidden" data-menu-abrir aria-expanded="false" aria-controls="menu-movil">
+          <span class="sr-only">Abrir menú</span>
+          <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2"/></svg>
+        </button>
+      </section>
+    </section>
+
+  </header>
+
+  <!-- Menú móvil -->
+  <aside id="menu-movil" class="fixed inset-0 z-50 overflow-y-auto bg-negro estrellas lg:hidden" role="dialog" aria-modal="true" aria-label="Menú" hidden>
+    <section class="flex items-center justify-between border-b border-linea-suave px-5 py-[10px]">
+      <a href="index.html" class="inline-flex min-h-[44px] items-center">
+        <img src="img/logo-i2h.png" alt="Interact2Hack, ir a Inicio" width="560" height="264" class="h-10 w-auto">
+      </a>
+      <button type="button" class="inline-flex h-11 w-11 items-center justify-center" data-menu-cerrar>
+        <span class="sr-only">Cerrar menú</span>
+        <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5 5 19" stroke="currentColor" stroke-width="2"/></svg>
+      </button>
+    </section>
+    <nav aria-label="Menú móvil" class="px-5 py-6">
+      <ul>
+        <li><a class="menu-enlace" href="index.html">Inicio<svg class="w-[18px] h-[18px] shrink-0" viewBox="0 0 18 18" fill="none" aria-hidden="true" focusable="false"><path d="M3 9h11.5M10 4.5 14.5 9 10 13.5" stroke="currentColor" stroke-width="1.8"/></svg></a></li>
+        <li><a class="menu-enlace" href="retos.html" aria-current="page">Retos<svg class="w-[18px] h-[18px] shrink-0" viewBox="0 0 18 18" fill="none" aria-hidden="true" focusable="false"><path d="M3 9h11.5M10 4.5 14.5 9 10 13.5" stroke="currentColor" stroke-width="1.8"/></svg></a></li>
+        <li><a class="menu-enlace" href="cronograma.html">Cronograma<svg class="w-[18px] h-[18px] shrink-0" viewBox="0 0 18 18" fill="none" aria-hidden="true" focusable="false"><path d="M3 9h11.5M10 4.5 14.5 9 10 13.5" stroke="currentColor" stroke-width="1.8"/></svg></a></li>
+        <li><a class="menu-enlace" href="aliados.html">Aliados<svg class="w-[18px] h-[18px] shrink-0" viewBox="0 0 18 18" fill="none" aria-hidden="true" focusable="false"><path d="M3 9h11.5M10 4.5 14.5 9 10 13.5" stroke="currentColor" stroke-width="1.8"/></svg></a></li>
+        <li><a class="menu-enlace" href="inscripcion.html">Inscripción<svg class="w-[18px] h-[18px] shrink-0" viewBox="0 0 18 18" fill="none" aria-hidden="true" focusable="false"><path d="M3 9h11.5M10 4.5 14.5 9 10 13.5" stroke="currentColor" stroke-width="1.8"/></svg></a></li>
+      </ul>
+    </nav>
+    <section class="flex items-end gap-4 px-5 pb-10">
+      <img src="img/mascota/nooby-senala.webp" alt="" width="494" height="630" class="w-24 shrink-0" loading="lazy">
+      <section class="flex flex-1 flex-col gap-3">
+        <a class="btn btn-primario w-full" href="inscripcion.html#inscribete">Inscríbete<svg class="w-[18px] h-[18px] shrink-0" viewBox="0 0 18 18" fill="none" aria-hidden="true" focusable="false"><path d="M3 9h11.5M10 4.5 14.5 9 10 13.5" stroke="currentColor" stroke-width="1.8"/></svg></a>
+        <p class="text-small text-lima" data-contador-texto>El early bird abre en</p>
+      </section>
+    </section>
+  </aside>
+
+  <main id="contenido" tabindex="-1">
+
+    <!-- ENCABEZADO -->
+    <section class="hero-interna relative overflow-hidden" aria-labelledby="titulo-pagina">
+      <figure class="hero-foto hero-foto-interna" data-anim data-deriva><img src="img/2025/foto-grupal.webp" srcset="img/2025/600/foto-grupal.webp 600w, img/2025/900/foto-grupal.webp 900w, img/2025/foto-grupal.webp 1200w" sizes="(min-width: 1280px) 55vw, 100vw" alt="Foto grupal de los participantes de Interact2Hack 2025 en el auditorio" width="1200" height="800" fetchpriority="high"></figure>
+      <section class="contenedor relative z-10 flex flex-col items-start pb-12 pt-8 md:pb-16 md:pt-12 xl:min-h-[540px] xl:justify-center">
+        <section class="flex w-full min-w-0 flex-col items-start gap-5 xl:max-w-[620px]">
+          <nav aria-label="Ruta de navegación" class="text-small text-atenuado">
+            <ol class="flex gap-2"><li><a class="underline-offset-4 hover:text-white hover:underline" href="index.html">Inicio</a></li><li aria-hidden="true">/</li><li aria-current="page" class="text-white">Retos</li></ol>
+          </nav>
+          <p class="kicker" data-anim>19–21 feb 2027 · Campus Cumbayá, USFQ</p>
+          <h1 id="titulo-pagina" class="titulo-pagina" data-anim>Los <span class="text-lima">5</span> retos</h1>
+          <p class="text-small text-atenuado" data-provisional="referencia-2026">Estos son los retos de la edición 2026.</p>
+          <p class="max-w-[640px] text-body text-atenuado md:text-lead" data-anim>Son retos reales planteados por empresas aliadas. Se presentan el <strong class="font-semibold text-white">viernes 19</strong>, en la apertura.</p>
+        </section>
+      </section>
+      <nav aria-label="Ir a un reto" class="contenedor relative pb-8" data-anim>
+        <ul class="flex gap-3 overflow-x-auto pb-2 md:flex-wrap md:gap-x-10 md:gap-y-4 md:overflow-visible">
+            <li class="shrink-0"><a class="acceso-reto" href="#reto-ia"><span class="icono-reto" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="4" y="8" width="16" height="12" rx="0"/><path d="M12 8V4M9.5 13.5v1M14.5 13.5v1M2 13v3M22 13v3"/></svg></span><span>Inteligencia artificial</span></a></li>
+            <li class="shrink-0"><a class="acceso-reto" href="#reto-apps"><span class="icono-reto" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="4" width="18" height="12"/><path d="M8 20h8M12 16v4"/></svg></span><span>Aplicaciones</span></a></li>
+            <li class="shrink-0"><a class="acceso-reto" href="#reto-videojuegos-ux"><span class="icono-reto" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M6 8h12a4 4 0 0 1 4 4v1a4 4 0 0 1-7 2.6L14 14h-4l-1 1.6A4 4 0 0 1 2 13v-1a4 4 0 0 1 4-4z"/><path d="M7 11v3M5.5 12.5h3M16 12h.01M18 12h.01"/></svg></span><span>Videojuegos y UX/UI</span></a></li>
+            <li class="shrink-0"><a class="acceso-reto" href="#reto-datos"><span class="icono-reto" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><span>Datos</span></a></li>
+            <li class="shrink-0"><a class="acceso-reto" href="#reto-marketing"><span class="icono-reto" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 10v4h4l7 4V6L7 10H3z"/><path d="M18 9a4 4 0 0 1 0 6M7 14l1.5 6"/></svg></span><span>Marketing digital</span></a></li>
+        </ul>
+      </nav>
+    </section>
+
+    <!-- LOS 5 RETOS -->
+    <section aria-labelledby="titulo-retos">
+      <section class="contenedor flex flex-col gap-8 py-20 md:py-24">
+        <h2 id="titulo-retos" class="titulo-h2" data-anim>Elige tu reto</h2>
+        <ol class="flex flex-col gap-6">
+          <li id="reto-ia" class="grid overflow-hidden border border-linea bg-tinta xl:grid-cols-2 " data-provisional="referencia-2026" data-anim>
+            <figure class="foto aspect-[16/10] border-0 xl:aspect-auto xl:h-full xl:min-h-[420px]" data-anim data-deriva><img src="img/2025/equipo-laptop.webp" srcset="img/2025/600/equipo-laptop.webp 600w, img/2025/900/equipo-laptop.webp 900w, img/2025/equipo-laptop.webp 1200w" sizes="(min-width: 1280px) 50vw, 100vw" alt="Participantes trabajan frente a sus laptops durante Interact2Hack 2025" width="1200" height="800" loading="lazy"><figcaption class="absolute bottom-3 left-3 z-10 text-kicker-s font-semibold uppercase">Edición 2025</figcaption></figure>
+            <section class="flex flex-col gap-5 p-6 md:p-10">
+              <section class="flex items-center gap-4">
+                <span class="icono-reto" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="4" y="8" width="16" height="12" rx="0"/><path d="M12 8V4M9.5 13.5v1M14.5 13.5v1M2 13v3M22 13v3"/></svg></span><span class="font-display text-[40px] font-black leading-none text-morado/70" aria-hidden="true">01</span>
+                <p class="kicker">Inteligencia artificial</p>
+              </section>
+              <header class="flex flex-col gap-2">
+                <h3 class="titulo-h2"><span class="sr-only">Reto 01, Inteligencia artificial: </span>Benchmark 360</h3>
+                <p class="text-small font-semibold uppercase tracking-[0.16em] text-atenuado">Lo planteó <span class="text-white">Netlife</span> · 2026</p>
+              </header>
+              <p class="text-body md:text-lead">Inteligencia competitiva para su mercado.</p>
+              <section class="flex flex-col gap-3"><p class="text-small text-atenuado"><span class="font-semibold text-white">Enfoque de la categoría:</span> Desarrollo de soluciones basadas en IA para resolver problemas reales en educación, negocios, sostenibilidad o impacto social.</p><section><p class="text-kicker-s font-semibold uppercase text-morado">Qué se desarrolla</p><ul class="mt-2 grid gap-1 text-small md:grid-cols-2"><li class="flex gap-2"><span class="text-morado" aria-hidden="true">▪</span>Prototipos con modelos de IA</li><li class="flex gap-2"><span class="text-morado" aria-hidden="true">▪</span>Sistemas de recomendación</li><li class="flex gap-2"><span class="text-morado" aria-hidden="true">▪</span>Automatización inteligente</li><li class="flex gap-2"><span class="text-morado" aria-hidden="true">▪</span>Aplicaciones con procesamiento de datos</li><li class="flex gap-2"><span class="text-morado" aria-hidden="true">▪</span>Soluciones con Machine Learning o herramientas generativas</li></ul></section></section>
+              <ul class="mt-auto grid gap-4 border-t border-linea pt-5 md:grid-cols-2">
+                <li><p class="text-kicker-s font-semibold uppercase text-morado">Qué entregas</p><p class="mt-1 text-small">Solución y pitch ante el jurado.</p></li>
+                <li><p class="text-kicker-s font-semibold uppercase text-morado">Premio</p><p class="mt-1"><span class="font-display text-[34px] font-black uppercase leading-none text-white">Hasta $400</span><span class="mt-1 block text-small text-atenuado">1.er lugar universidad</span></p></li>
+              </ul>
+            </section>
+          </li>
+          <li id="reto-apps" class="grid overflow-hidden border border-linea bg-tinta xl:grid-cols-2 xl:[&>figure]:order-2" data-provisional="referencia-2026" data-anim>
+            <figure class="foto aspect-[16/10] border-0 xl:aspect-auto xl:h-full xl:min-h-[420px]" data-anim data-deriva><img src="img/2025/ambiente-laptops.webp" srcset="img/2025/600/ambiente-laptops.webp 600w, img/2025/900/ambiente-laptops.webp 900w, img/2025/ambiente-laptops.webp 1200w" sizes="(min-width: 1280px) 50vw, 100vw" alt="Un equipo de cuatro personas trabaja en sus laptops en una mesa" width="1200" height="800" loading="lazy"><figcaption class="absolute bottom-3 left-3 z-10 text-kicker-s font-semibold uppercase">Edición 2025</figcaption></figure>
+            <section class="flex flex-col gap-5 p-6 md:p-10">
+              <section class="flex items-center gap-4">
+                <span class="icono-reto" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="4" width="18" height="12"/><path d="M8 20h8M12 16v4"/></svg></span><span class="font-display text-[40px] font-black leading-none text-morado/70" aria-hidden="true">02</span>
+                <p class="kicker">Aplicaciones</p>
+              </section>
+              <header class="flex flex-col gap-2">
+                <h3 class="titulo-h2"><span class="sr-only">Reto 02, Aplicaciones: </span>Mi Contador de Bolsillo</h3>
+                <p class="text-small font-semibold uppercase tracking-[0.16em] text-atenuado">Lo planteó <span class="text-white">DeUna</span> · 2026</p>
+              </header>
+              <p class="text-body md:text-lead">Un asistente financiero para microcomerciantes.</p>
+              <section class="flex flex-col gap-3"><p class="text-small text-atenuado"><span class="font-semibold text-white">Enfoque de la categoría:</span> Creación de aplicaciones y plataformas digitales que solucionen desafíos actuales mediante tecnología funcional y escalable.</p><section><p class="text-kicker-s font-semibold uppercase text-morado">Qué se desarrolla</p><ul class="mt-2 grid gap-1 text-small md:grid-cols-2"><li class="flex gap-2"><span class="text-morado" aria-hidden="true">▪</span>Apps móviles</li><li class="flex gap-2"><span class="text-morado" aria-hidden="true">▪</span>Plataformas web</li><li class="flex gap-2"><span class="text-morado" aria-hidden="true">▪</span>Soluciones para optimizar procesos</li><li class="flex gap-2"><span class="text-morado" aria-hidden="true">▪</span>Herramientas digitales de impacto social o empresarial</li></ul></section></section>
+              <ul class="mt-auto grid gap-4 border-t border-linea pt-5 md:grid-cols-2">
+                <li><p class="text-kicker-s font-semibold uppercase text-morado">Qué entregas</p><p class="mt-1 text-small">Solución y pitch ante el jurado.</p></li>
+                <li><p class="text-kicker-s font-semibold uppercase text-morado">Premio</p><p class="mt-1"><span class="font-display text-[34px] font-black uppercase leading-none text-white">Hasta $400</span><span class="mt-1 block text-small text-atenuado">1.er lugar universidad</span></p></li>
+              </ul>
+            </section>
+          </li>
+          <li id="reto-videojuegos-ux" class="grid overflow-hidden border border-linea bg-tinta xl:grid-cols-2 " data-provisional="referencia-2026" data-anim>
+            <figure class="foto aspect-[16/10] border-0 xl:aspect-auto xl:h-full xl:min-h-[420px]" data-anim data-deriva><img src="img/2025/ambiente-mesa.webp" srcset="img/2025/600/ambiente-mesa.webp 600w, img/2025/900/ambiente-mesa.webp 900w, img/2025/ambiente-mesa.webp 1200w" sizes="(min-width: 1280px) 50vw, 100vw" alt="Un participante explica una idea a su equipo alrededor de la mesa" width="1200" height="800" loading="lazy"><figcaption class="absolute bottom-3 left-3 z-10 text-kicker-s font-semibold uppercase">Edición 2025</figcaption></figure>
+            <section class="flex flex-col gap-5 p-6 md:p-10">
+              <section class="flex items-center gap-4">
+                <span class="icono-reto" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M6 8h12a4 4 0 0 1 4 4v1a4 4 0 0 1-7 2.6L14 14h-4l-1 1.6A4 4 0 0 1 2 13v-1a4 4 0 0 1 4-4z"/><path d="M7 11v3M5.5 12.5h3M16 12h.01M18 12h.01"/></svg></span><span class="font-display text-[40px] font-black leading-none text-morado/70" aria-hidden="true">03</span>
+                <p class="kicker">Videojuegos y UX/UI</p>
+              </section>
+              <header class="flex flex-col gap-2">
+                <h3 class="titulo-h2"><span class="sr-only">Reto 03, Videojuegos y UX/UI: </span>El Cashback del Barrio</h3>
+                <p class="text-small font-semibold uppercase tracking-[0.16em] text-atenuado">Lo planteó <span class="text-white">DeUna</span> · 2026</p>
+              </header>
+              <p class="text-body md:text-lead">Fidelización para tiendas de barrio.</p>
+              <section class="flex flex-col gap-3"><p class="text-small text-atenuado"><span class="font-semibold text-white">Enfoque de la categoría:</span> Desarrollo de videojuegos o experiencias digitales interactivas con propósito educativo, social o de entretenimiento.</p><section><p class="text-kicker-s font-semibold uppercase text-morado">Qué se desarrolla</p><ul class="mt-2 grid gap-1 text-small md:grid-cols-2"><li class="flex gap-2"><span class="text-morado" aria-hidden="true">▪</span>Videojuegos funcionales</li><li class="flex gap-2"><span class="text-morado" aria-hidden="true">▪</span>Narrativas interactivas</li><li class="flex gap-2"><span class="text-morado" aria-hidden="true">▪</span>Experiencias inmersivas</li><li class="flex gap-2"><span class="text-morado" aria-hidden="true">▪</span>Mecánicas de gamificación</li></ul></section></section>
+              <ul class="mt-auto grid gap-4 border-t border-linea pt-5 md:grid-cols-2">
+                <li><p class="text-kicker-s font-semibold uppercase text-morado">Qué entregas</p><p class="mt-1 text-small">Solución y pitch ante el jurado.</p></li>
+                <li><p class="text-kicker-s font-semibold uppercase text-morado">Premio</p><p class="mt-1"><span class="font-display text-[34px] font-black uppercase leading-none text-white">Hasta $400</span><span class="mt-1 block text-small text-atenuado">1.er lugar universidad</span></p></li>
+              </ul>
+            </section>
+          </li>
+          <li id="reto-datos" class="grid overflow-hidden border border-linea bg-tinta xl:grid-cols-2 xl:[&>figure]:order-2" data-provisional="referencia-2026" data-anim>
+            <figure class="foto aspect-[16/10] border-0 xl:aspect-auto xl:h-full xl:min-h-[420px]" data-anim data-deriva><img src="img/2025/equipo-idea.webp" srcset="img/2025/600/equipo-idea.webp 600w, img/2025/900/equipo-idea.webp 900w, img/2025/equipo-idea.webp 1200w" sizes="(min-width: 1280px) 50vw, 100vw" alt="Un equipo conversa sobre su proyecto con las laptops abiertas" width="1200" height="800" loading="lazy"><figcaption class="absolute bottom-3 left-3 z-10 text-kicker-s font-semibold uppercase">Edición 2025</figcaption></figure>
+            <section class="flex flex-col gap-5 p-6 md:p-10">
+              <section class="flex items-center gap-4">
+                <span class="icono-reto" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><span class="font-display text-[40px] font-black leading-none text-morado/70" aria-hidden="true">04</span>
+                <p class="kicker">Datos</p>
+              </section>
+              <header class="flex flex-col gap-2">
+                <h3 class="titulo-h2"><span class="sr-only">Reto 04, Datos: </span>Antes de que se vayan</h3>
+                <p class="text-small font-semibold uppercase tracking-[0.16em] text-atenuado">Lo planteó <span class="text-white">DeUna</span> · 2026</p>
+              </header>
+              <p class="text-body md:text-lead">Anticipar qué comercios dejarán la plataforma.</p>
+              <section class="flex flex-col gap-3"><p class="text-small text-atenuado"><span class="font-semibold text-white">Enfoque de la categoría:</span> Análisis e interpretación de datos para generar información estratégica que permita tomar decisiones fundamentadas.</p><section><p class="text-kicker-s font-semibold uppercase text-morado">Qué se desarrolla</p><ul class="mt-2 grid gap-1 text-small md:grid-cols-2"><li class="flex gap-2"><span class="text-morado" aria-hidden="true">▪</span>Visualizaciones de datos</li><li class="flex gap-2"><span class="text-morado" aria-hidden="true">▪</span>Dashboards interactivos</li><li class="flex gap-2"><span class="text-morado" aria-hidden="true">▪</span>Modelos predictivos básicos</li><li class="flex gap-2"><span class="text-morado" aria-hidden="true">▪</span>Análisis de tendencias</li></ul></section></section>
+              <ul class="mt-auto grid gap-4 border-t border-linea pt-5 md:grid-cols-2">
+                <li><p class="text-kicker-s font-semibold uppercase text-morado">Qué entregas</p><p class="mt-1 text-small">Solución y pitch ante el jurado.</p></li>
+                <li><p class="text-kicker-s font-semibold uppercase text-morado">Premio</p><p class="mt-1"><span class="font-display text-[34px] font-black uppercase leading-none text-white">Hasta $400</span><span class="mt-1 block text-small text-atenuado">1.er lugar universidad</span></p></li>
+              </ul>
+            </section>
+          </li>
+          <li id="reto-marketing" class="grid overflow-hidden border border-linea bg-tinta xl:grid-cols-2 " data-provisional="referencia-2026" data-anim>
+            <figure class="foto aspect-[16/10] border-0 xl:aspect-auto xl:h-full xl:min-h-[420px]" data-anim data-deriva><img src="img/2025/ambiente-sala.webp" srcset="img/2025/600/ambiente-sala.webp 600w, img/2025/900/ambiente-sala.webp 900w, img/2025/ambiente-sala.webp 1200w" sizes="(min-width: 1280px) 50vw, 100vw" alt="Sala llena de equipos trabajando en mesas durante el hackathon" width="1200" height="800" loading="lazy"><figcaption class="absolute bottom-3 left-3 z-10 text-kicker-s font-semibold uppercase">Edición 2025</figcaption></figure>
+            <section class="flex flex-col gap-5 p-6 md:p-10">
+              <section class="flex items-center gap-4">
+                <span class="icono-reto" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 10v4h4l7 4V6L7 10H3z"/><path d="M18 9a4 4 0 0 1 0 6M7 14l1.5 6"/></svg></span><span class="font-display text-[40px] font-black leading-none text-morado/70" aria-hidden="true">05</span>
+                <p class="kicker">Marketing digital</p>
+              </section>
+              <header class="flex flex-col gap-2">
+                <h3 class="titulo-h2"><span class="sr-only">Reto 05, Marketing digital: </span>Lanzamiento POVA Curve 2 5G</h3>
+                <p class="text-small font-semibold uppercase tracking-[0.16em] text-atenuado">Lo planteó <span class="text-white">TECNO</span> · 2026</p>
+              </header>
+              <p class="text-body md:text-lead">Marketing para el lanzamiento de un teléfono.</p>
+              <ul class="mt-auto grid gap-4 border-t border-linea pt-5 md:grid-cols-2">
+                <li><p class="text-kicker-s font-semibold uppercase text-morado">Qué entregas</p><p class="mt-1 text-small">Solución y pitch ante el jurado.</p></li>
+                <li><p class="text-kicker-s font-semibold uppercase text-morado">Premio</p><p class="mt-1"><span class="font-display text-[34px] font-black uppercase leading-none text-white">Hasta $400</span><span class="mt-1 block text-small text-atenuado">1.er lugar universidad</span></p></li>
+              </ul>
+            </section>
+          </li>
+        </ol>
+      </section>
+    </section>
+
+    <!-- CÓMO SE EVALÚA -->
+    <section class="bg-tinta rejilla" aria-labelledby="titulo-evaluacion">
+      <section class="contenedor grid gap-10 py-20 md:py-24 xl:grid-cols-2 xl:items-center xl:gap-16">
+        <header class="flex flex-col items-start gap-4">
+          <p class="kicker" data-anim>Domingo 21</p>
+          <h2 id="titulo-evaluacion" class="titulo-h2" data-anim>El pitch final</h2>
+
+          <p class="text-body text-atenuado md:text-lead" data-anim>Entrega de soluciones, pitch ante el jurado y premiación. Presentas tu proyecto ante <strong class="font-semibold text-white">jurados académicos y empresariales</strong>.</p>
+          <p class="text-body text-atenuado" data-anim>Mentores y jurados: profesionales de las empresas aliadas y de la academia.</p>
+          <p class="border-l-4 border-lima pl-5 font-display text-h3-m font-black uppercase md:text-h3" data-anim>No es solo competir: es aprender de entornos reales, innovar y comunicar ideas con impacto.</p>
+        </header>
+        <figure class="foto aspect-[4/5] xl:aspect-[4/5]" data-anim data-deriva><img src="img/2025/pitch-jurado.webp" srcset="img/2025/600/pitch-jurado.webp 600w, img/2025/900/pitch-jurado.webp 900w, img/2025/pitch-jurado.webp 1200w" sizes="(min-width: 1280px) 50vw, 100vw" alt="Dos participantes presentan su pitch ante el jurado en 2025" width="1200" height="800" loading="lazy"><figcaption class="absolute bottom-3 left-3 z-10 text-kicker-s font-semibold uppercase">Pitch · 2025</figcaption></figure>
+      </section>
+    </section>
+
+    <!-- PREMIOS -->
+    <section aria-labelledby="titulo-premios">
+      <section class="contenedor flex flex-col gap-10 py-20 md:py-24">
+        <header class="flex flex-col items-start gap-3" data-anim>
+          <p class="kicker">Premios y beneficios</p>
+          <h2 id="titulo-premios" class="titulo-h2">Qué te puedes llevar</h2>
+
+        </header>
+        <section class="grid gap-6 md:gap-4 md:grid-cols-2">
+          <article class="flex flex-col border border-linea bg-tinta" data-provisional="referencia-2026" data-anim>
+            <h3 class="titulo-h3 border-b border-linea px-6 py-5">Universidad</h3>
+            <ol>
+              <li class="flex items-baseline justify-between gap-4 border-b border-linea-suave px-6 py-4 last:border-0"><span class="text-body text-atenuado">1.er lugar</span><span class="cifra text-lima">$400</span></li>
+              <li class="flex items-baseline justify-between gap-4 border-b border-linea-suave px-6 py-4 last:border-0"><span class="text-body text-atenuado">2.º lugar</span><span class="cifra text-lima">$300</span></li>
+              <li class="flex items-baseline justify-between gap-4 border-b border-linea-suave px-6 py-4 last:border-0"><span class="text-body text-atenuado">3.er lugar</span><span class="cifra text-lima">$200</span></li>
+            </ol>
+          </article>
+          <article class="flex flex-col border border-linea bg-tinta" data-provisional="referencia-2026" data-anim>
+            <h3 class="titulo-h3 border-b border-linea px-6 py-5">Colegio</h3>
+            <ol>
+              <li class="flex items-baseline justify-between gap-4 border-b border-linea-suave px-6 py-4 last:border-0"><span class="text-body text-atenuado">1.er lugar</span><span class="cifra text-lima">$300</span></li>
+              <li class="flex items-baseline justify-between gap-4 border-b border-linea-suave px-6 py-4 last:border-0"><span class="text-body text-atenuado">2.º lugar</span><span class="cifra text-lima">$200</span></li>
+              <li class="flex items-baseline justify-between gap-4 border-b border-linea-suave px-6 py-4 last:border-0"><span class="text-body text-atenuado">3.er lugar</span><span class="cifra text-lima">$100</span></li>
+            </ol>
+          </article>
+        </section>
+        <p class="text-small text-atenuado" data-provisional="referencia-2026">Montos de la edición 2026.</p>
+        <section class="grid gap-6 md:gap-4 md:grid-cols-2">
+          <figure class="foto aspect-[3/2]" data-anim data-deriva><img src="img/2025/premio-nooby-gamer.webp" srcset="img/2025/600/premio-nooby-gamer.webp 600w, img/2025/900/premio-nooby-gamer.webp 900w, img/2025/premio-nooby-gamer.webp 1200w" sizes="(min-width: 1280px) 50vw, 100vw" alt="Ganadores del Premio Nooby Gamer 2025 en el escenario" width="1200" height="800" loading="lazy"><figcaption class="absolute bottom-3 left-3 z-10 text-kicker-s font-semibold uppercase">Premio Nooby Gamer · 2025</figcaption></figure>
+          <figure class="foto aspect-[3/2]" data-anim data-deriva><img src="img/2025/premio-colegios.webp" srcset="img/2025/600/premio-colegios.webp 600w, img/2025/900/premio-colegios.webp 900w, img/2025/premio-colegios.webp 1200w" sizes="(min-width: 1280px) 50vw, 100vw" alt="Estudiantes de colegio reciben el Premio colegios 2025" width="1200" height="800" loading="lazy"><figcaption class="absolute bottom-3 left-3 z-10 text-kicker-s font-semibold uppercase">Premio colegios · 2025</figcaption></figure>
+        </section>
+        <ul class="grid gap-6 md:gap-4 md:grid-cols-2 xl:grid-cols-4">
+          <li class="flex flex-col gap-2 border-t-2 border-morado pt-4" data-anim><h3 class="font-semibold">Premios tecnológicos</h3><p class="text-small text-atenuado">Software, hardware y herramientas profesionales.</p></li>
+          <li class="flex flex-col gap-2 border-t-2 border-morado pt-4" data-anim><h3 class="font-semibold">Becas y programas</h3><p class="text-small text-atenuado">Becas académicas, programas de verano y programas trainee.</p></li>
+          <li class="flex flex-col gap-2 border-t-2 border-morado pt-4" data-anim><h3 class="font-semibold">Si estás en colegio</h3><p class="text-small text-atenuado"><strong class="text-white">100 %</strong> de descuento en el examen de ingreso a la USFQ.</p></li>
+          <li class="flex flex-col gap-2 border-t-2 border-morado pt-4" data-anim><h3 class="font-semibold">Vinculación temprana</h3><p class="text-small text-atenuado">Con universidades y empresas. En 2025, <strong class="text-white">8 empresas</strong> vinieron a reclutar.</p></li>
+        </ul>
+      </section>
+    </section>
+
+    <!-- FRANJA INSCRÍBETE -->
+    <section class="relative overflow-hidden bg-morado text-tinta" aria-labelledby="titulo-franja">
+      <section class="contenedor relative flex flex-col gap-6 py-14 md:flex-row md:items-center md:justify-between md:py-16">
+        <header class="flex max-w-[640px] flex-col gap-3" data-anim>
+          <h2 id="titulo-franja" class="titulo-h2">Tu próximo reto empieza aquí</h2>
+          <p class="text-body font-semibold md:text-lead" data-cta-texto>Inscríbete en el early bird, del 5 al 20 de enero.</p>
+          <p class="mt-2"><a class="btn bg-tinta text-white hover:bg-negro" href="inscripcion.html#inscribete">Inscríbete<svg class="w-[18px] h-[18px] shrink-0" viewBox="0 0 18 18" fill="none" aria-hidden="true" focusable="false"><path d="M3 9h11.5M10 4.5 14.5 9 10 13.5" stroke="currentColor" stroke-width="1.8"/></svg></a></p>
+        </header>
+        <img src="img/mascota/nooby-llamas.webp" alt="" width="390" height="520" loading="lazy" class="pointer-events-none w-40 self-end md:w-56 xl:w-64" data-anim>
+      </section>
+    </section>
+
+  </main>
+
+  <!-- NOOBY GUÍA -->
+  <aside class="nooby-guia" data-nooby hidden>
+    <section id="nooby-burbuja" class="burbuja burbuja-izq w-[250px] text-[14px] md:w-[280px]" hidden>
+      <p data-nooby-texto aria-live="polite"></p>
+      <section class="mt-2 flex items-center justify-between gap-3">
+        <button type="button" class="min-h-[36px] text-[13px] font-semibold uppercase tracking-[0.12em] text-lima" data-nooby-siguiente>Otro consejo</button>
+        <button type="button" class="min-h-[36px] text-[13px] text-atenuado hover:text-white" data-nooby-cerrar>Cerrar</button>
+      </section>
+    </section>
+    <button type="button" class="nooby-boton" aria-expanded="false" aria-controls="nooby-burbuja" data-nooby-boton>
+      <span class="sr-only">Consejos de Nooby</span>
+      <img src="img/mascota/nooby-saludo.webp" alt="" width="505" height="600" class="h-auto w-16 md:w-20" data-nooby-img>
+    </button>
+    <ul hidden data-nooby-consejos>
+      <li data-pose="nooby-saludo">¡Hola! Soy <strong class="text-white">Nooby</strong>, la mascota de Interact2Hack. Tócame cuando quieras otro consejo.</li>
+      <li data-pose="nooby-senala">Hay retos de datos, de IA, de producto y de marketing: por eso participan perfiles muy distintos.</li>
+      <li data-pose="nooby-saludo">Los retos se presentan el <strong class="text-white">viernes 19</strong>, el mismo día en que se forman los equipos.</li>
+      <li data-pose="nooby-saludo" data-hasta="2027-01-20T23:59:59-05:00">El early bird va del <strong class="text-white">5 al 20 de enero</strong>. <a class="font-semibold text-morado underline underline-offset-4" href="inscripcion.html#inscribete">Inscríbete</a></li>
+      <li data-pose="nooby-saludo">¿Juegas? Prueba <a class="font-semibold text-morado underline underline-offset-4" href="index.html#juego">Misión: depura la galaxia</a>, el minijuego de Inicio.</li>
+    </ul>
+  </aside>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="border-t border-linea bg-negro">
+    <section class="contenedor grid gap-10 py-14 md:grid-cols-2 xl:grid-cols-12 xl:py-16">
+      <section class="flex flex-col gap-4 xl:col-span-4">
+        <p class="font-display text-h3-m font-black uppercase">Interact<span class="text-lima">2</span>Hack 2027</p>
+        <p class="text-small text-atenuado">19, 20 y 21 de febrero de 2027<br>Campus Cumbayá, Universidad San Francisco de Quito</p>
+        <p class="text-small">Síguenos en Instagram: <a class="font-semibold text-morado underline-offset-4 hover:underline" href="https://www.instagram.com/usfqinteractivos/" rel="noopener">@usfqinteractivos</a></p>
+      </section>
+
+      <nav aria-label="Pie de página" class="xl:col-span-3">
+        <h2 class="kicker mb-3">Sitio</h2>
+        <ul class="flex flex-col">
+          <li><a class="enlace text-white" href="retos.html">Retos</a></li>
+          <li><a class="enlace text-white" href="cronograma.html">Cronograma</a></li>
+          <li><a class="enlace text-white" href="aliados.html">Aliados</a></li>
+          <li><a class="enlace text-white" href="inscripcion.html">Inscripción</a></li>
+        </ul>
+      </nav>
+
+      <section class="md:col-span-2 xl:col-span-5">
+        <h2 class="kicker mb-3">Contacto</h2>
+        <address class="flex flex-col gap-4 not-italic">
+          <p class="text-small leading-relaxed">
+            <strong class="text-[17px] font-semibold text-white">Andrés Parra</strong><br>
+            <span class="text-atenuado">Director de Interact2Hack</span><br>
+            <a class="text-morado underline-offset-4 hover:underline" href="mailto:aparra@usfq.edu.ec">aparra@usfq.edu.ec</a> ·
+            <a class="text-morado underline-offset-4 hover:underline" href="tel:+593998015940">099&nbsp;801&nbsp;5940</a>
+          </p>
+          <p class="text-small leading-relaxed">
+            <strong class="text-[17px] font-semibold text-white">Mark Bueno</strong><br>
+            <span class="text-atenuado">Coordinador de Diseño de Medios Interactivos</span><br>
+            <a class="text-morado underline-offset-4 hover:underline" href="mailto:msbueno@usfq.edu.ec">msbueno@usfq.edu.ec</a>
+          </p>
+        </address>
+      </section>
+    </section>
+
+    <!-- Créditos -->
+    <section class="border-t border-linea-suave">
+      <section class="contenedor flex flex-col gap-5 py-6 md:flex-row md:items-center md:justify-between">
+        <ul class="flex flex-nowrap items-center gap-4 md:gap-8" aria-label="Organizan">
+          <li class="shrink-0"><img src="img/logo-i2h.png" alt="Interact2Hack" width="560" height="264" class="h-7 w-auto md:h-10" loading="lazy"></li>
+          <li class="shrink-0"><img src="img/logo-usfq-mi.png" alt="USFQ Medios Interactivos" width="780" height="130" class="h-5 w-auto md:h-8" loading="lazy"></li>
+          <li class="shrink-0"><img src="img/logo-nestlab.png" alt="NESTLab" width="673" height="144" class="h-5 w-auto md:h-8" loading="lazy"></li>
+        </ul>
+        <p class="text-small text-atenuado">© 2026 Interact2Hack · Universidad San Francisco de Quito</p>
+      </section>
+    </section>
+  </footer>
+
+</body>
+</html>

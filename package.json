@@ -1,0 +1,14 @@
+{
+  "name": "interact2hack-2027",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio oficial de Interact2Hack 2027, el hackathon de la USFQ (19–21 feb 2027).",
+  "scripts": {
+    "build": "tailwindcss -i ./src/estilos.css -o ./css/estilos.css --minify",
+    "dev": "tailwindcss -i ./src/estilos.css -o ./css/estilos.css --watch",
+    "start": "npx --yes serve ."
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}
