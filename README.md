@@ -1,7 +1,7 @@
 # Interact2Hack 2027 · Sitio oficial
 
 **Proyecto final de Desarrollo Web 1** · Universidad San Francisco de Quito  
-**Autor:** Miguel Angel Nieto Herrera  
+**Autor:** Miguel Nieto   
 **Fecha:** diciembre de 2026  
 **Sitio publicado:** https://migueln14z.github.io/interact2hack-2027/
 
